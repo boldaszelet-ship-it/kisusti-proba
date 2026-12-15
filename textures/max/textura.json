@@ -1,0 +1,54 @@
+{
+ "PaintedPlaster015": {
+  "forras": "https://ambientcg.com/view?id=PaintedPlaster015",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/PaintedPlaster015_{c,n}.webp"
+ },
+ "PaintedPlaster010": {
+  "forras": "https://ambientcg.com/view?id=PaintedPlaster010",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/PaintedPlaster010_{c,n}.webp"
+ },
+ "Planks012": {
+  "forras": "https://ambientcg.com/view?id=Planks012",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/Planks012_{c,n}.webp"
+ },
+ "PaintedWood009C": {
+  "forras": "https://ambientcg.com/view?id=PaintedWood009C",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/PaintedWood009C_{c,n}.webp"
+ },
+ "RoofingTiles006": {
+  "forras": "https://ambientcg.com/view?id=RoofingTiles006",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/RoofingTiles006_{c,n}.webp"
+ },
+ "Bricks076A": {
+  "forras": "https://ambientcg.com/view?id=Bricks076A",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/Bricks076A_{c,n}.webp"
+ },
+ "Rust009": {
+  "forras": "https://ambientcg.com/view?id=Rust009",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/Rust009_{c,n}.webp"
+ },
+ "Gravel023": {
+  "forras": "https://ambientcg.com/view?id=Gravel023",
+  "licenc": "CC0",
+  "hova": "game/textures/pbr2k/Gravel023_{c,n}.webp"
+ },
+ "excavated_soil_wall": {
+  "forras": "https://polyhaven.com/a/excavated_soil_wall",
+  "licenc": "CC0",
+  "hova": "game/textures/max/excavated_soil_wall_{c,n,arm}.webp",
+  "mire": "a nyitott sír fala (ásott, száraz agyagos föld)"
+ },
+ "brown_mud_03": {
+  "forras": "https://polyhaven.com/a/brown_mud_03",
+  "licenc": "CC0",
+  "hova": "game/textures/max/brown_mud_03_{c,n,arm}.webp",
+  "mire": "a kiásott földkupac (laza rögök)"
+ }
+}

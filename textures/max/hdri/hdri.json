@@ -1,0 +1,44 @@
+{
+ "nappal": {
+  "id": "countrytrax_midday",
+  "fajl": "nappal.png",
+  "forras": "https://polyhaven.com/a/countrytrax_midday",
+  "licenc": "CC0",
+  "atlagL": 0.6926,
+  "maxL": 33110.3,
+  "nFel": 0.13653,
+  "nLe": 0.13578,
+  "plafon": 3.0,
+  "napU": 0.6006,
+  "napV": 0.0918,
+  "kB": 252.1
+ },
+ "alkony": {
+  "id": "evening_field",
+  "fajl": "alkony.png",
+  "forras": "https://polyhaven.com/a/evening_field",
+  "licenc": "CC0",
+  "atlagL": 0.6963,
+  "maxL": 20.64,
+  "nFel": 1.21833,
+  "nLe": 0.08129,
+  "plafon": 3.0,
+  "napU": 0.6045,
+  "napV": 0.4473,
+  "kB": 274.7
+ },
+ "ejjel": {
+  "id": "clarens_night_02",
+  "fajl": "ejjel.png",
+  "forras": "https://polyhaven.com/a/clarens_night_02",
+  "licenc": "CC0",
+  "atlagL": 0.6263,
+  "maxL": 28866.28,
+  "nFel": 0.27397,
+  "nLe": 0.19984,
+  "plafon": 3.0,
+  "napU": 0.6006,
+  "napV": 0.377,
+  "kB": 297.8
+ }
+}
